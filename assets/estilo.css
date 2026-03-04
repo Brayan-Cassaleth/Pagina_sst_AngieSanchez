@@ -1,0 +1,39 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+.container{
+    width: 95%;
+    margin: auto;
+}
+
+.navegacion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 40px;
+}
+
+.container .navegacion img{
+    width: 180px;
+}
+
+.navegacion .nav-menu{
+    display: flex;
+}
+
+.navegacion .nav-menu li{
+    margin: 20px;
+    font-size: 17px;
+}
