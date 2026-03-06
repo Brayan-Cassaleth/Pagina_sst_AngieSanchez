@@ -4,6 +4,11 @@
     padding: 0;
 }
 
+body{
+    width: 1250px;
+    margin: auto;
+}
+
 a{
     text-decoration: none;
 }
@@ -37,6 +42,10 @@ a{
 
 .container .navegacion ul li a{
     color:#0652DD;
+}
+
+.container .navegacion ul li a:hover{
+    text-decoration: underline;
 }
 
 .presentacion{
